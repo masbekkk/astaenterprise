@@ -37,6 +37,7 @@ export default function Home() {
   const [openFaq, setOpenFaq] = useState(null);
   const [planResult, setPlanResult] = useState(() => getInitialCachedPlanResult());
   const [planLoading, setPlanLoading] = useState(false);
+  const [billingCycle, setBillingCycle] = useState("monthly");
 
   // Fetch plans once on entry; the status remains explicit if the service fails.
   useEffect(() => {
@@ -57,8 +58,8 @@ export default function Home() {
   };
 
   const pricingTiers = useMemo(
-    () => getPaidPlanTiers(planResult.data, t.pricing, lang),
-    [planResult.data, t.pricing, lang]
+    () => getPaidPlanTiers(planResult.data, t.pricing, lang, billingCycle),
+    [planResult.data, t.pricing, lang, billingCycle]
   );
 
   const toggleFaq = (index) => {
@@ -370,6 +371,21 @@ export default function Home() {
               <span>{t.pricingSource[planResult.status || 'static']}</span>
               {planResult.status !== 'live' && <button type="button" onClick={() => refreshPlans()} disabled={planLoading} className="font-semibold text-primary underline underline-offset-4 disabled:opacity-60">{planLoading ? t.pricingSource.checking : t.pricingSource.retry}</button>}
             </div>
+            <div className="mb-6 flex justify-center">
+              <div role="group" aria-label={t.pricing.billingLabel} className="inline-flex max-w-full rounded-lg border border-brand-200 bg-surface p-1">
+                {["monthly", "yearly"].map(cycle => (
+                  <button
+                    key={cycle}
+                    type="button"
+                    aria-pressed={billingCycle === cycle}
+                    onClick={() => setBillingCycle(cycle)}
+                    className={`min-h-11 rounded-md px-4 text-sm font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${billingCycle === cycle ? "bg-primary text-white" : "text-brand-900 hover:bg-background"}`}
+                  >
+                    {t.pricing.billingCycles[cycle]}
+                  </button>
+                ))}
+              </div>
+            </div>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
               {pricingTiers.map((tier) => (
                 <div
@@ -392,9 +408,14 @@ export default function Home() {
                       <p className="text-xs text-zinc-500 mt-1.5 min-h-[36px]">{tier.tagline}</p>
                     </div>
 
-                    <div className="flex items-baseline gap-1">
-                      <span className="text-3xl sm:text-4xl font-bold text-zinc-950">{tier.price}</span>
-                      {tier.period && <span className="text-xs text-zinc-500 font-medium">{tier.period}</span>}
+                    <div>
+                      <div className="flex flex-wrap items-baseline gap-x-1">
+                        <span className={`${tier.quote ? "text-xl" : "text-3xl sm:text-4xl"} font-bold text-zinc-950`}>{tier.price}</span>
+                        {tier.period && <span className="text-xs text-zinc-500 font-medium">{tier.period}</span>}
+                      </div>
+                      {tier.savesTwoMonths && (
+                        <p className="mt-2 text-xs font-semibold text-brand-900">{t.pricing.annualSavings}</p>
+                      )}
                     </div>
 
                     <ul className="space-y-3 pt-4 border-t border-zinc-100">
@@ -415,8 +436,13 @@ export default function Home() {
                             : "bg-zinc-100 hover:bg-zinc-200 text-zinc-900 border border-zinc-200"
                         }`}
                        asChild>
-                      <a href={getPurchaseUrl(tier.name, lang)} target="_blank" rel="noopener noreferrer" data-testid="purchase-plan">
-                        {tier.ctaText}
+                      <a
+                        href={getPurchaseUrl(tier.name, lang, { billingCycle: tier.billingCycle, quote: tier.quote })}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-testid="purchase-plan"
+                      >
+                        {tier.quote ? t.pricing.annualQuoteCta : tier.ctaText}
                       </a>
                     </Button>
                   </div>

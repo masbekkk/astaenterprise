@@ -14,9 +14,12 @@ export function getTrialUrl(lang = 'id') {
   return url.href;
 }
 
-export function getPurchaseUrl(planName, lang = 'id') {
+export function getPurchaseUrl(planName, lang = 'id', { billingCycle, quote = false } = {}) {
+  const periods = lang === 'en' ? { monthly: 'monthly', yearly: 'annual' } : { monthly: 'bulanan', yearly: 'tahunan' };
+  const period = periods[billingCycle];
+  const packageName = period ? `${planName} (${period})` : planName || 'ERP';
   const message = lang === 'en'
-    ? `Hello BerkahEmas, I would like to buy the ${planName || 'ERP'} package for my gold store.`
-    : `Halo BerkahEmas, saya ingin membeli paket ${planName || 'ERP'} untuk toko emas saya.`;
+    ? `Hello BerkahEmas, I would like to ${quote ? 'ask about' : 'buy'} the ${packageName} package for my gold store.`
+    : `Halo BerkahEmas, saya ingin ${quote ? 'menanyakan harga' : 'membeli'} paket ${packageName} untuk toko emas saya.`;
   return `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(message)}`;
 }
