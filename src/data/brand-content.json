@@ -2,7 +2,7 @@
   "id": {
     "meta": {
       "title": "BerkahEmas — Software Toko Emas",
-      "description": "Software toko emas untuk inventori, POS kasir, buyback, dan laporan. Coba BerkahEmas gratis 3 hari atau beli paket melalui WhatsApp.",
+      "description": "Software toko emas untuk inventori, POS kasir, buyback, dan laporan. Coba BerkahEmas gratis 1 minggu atau beli paket melalui WhatsApp.",
       "keywords": "software toko emas, aplikasi kasir emas, inventori emas, buyback, BerkahEmas"
     },
     "nav": {
@@ -26,7 +26,7 @@
       "titleStart": "BerkahEmas — ",
       "titleHighlight": "Software Toko Emas",
       "subheadline": "Inventori, POS kasir, buyback, dan laporan dalam satu aplikasi. Kenali alur BerkahEmas untuk operasional harian toko Anda.",
-      "ctaPrimary": "Coba Gratis 3 Hari",
+      "ctaPrimary": "Coba Gratis 1 Minggu",
       "ctaSecondary": "Lihat Fitur",
       "ctaPlans": "Lihat paket dan harga",
       "highlights": [
@@ -119,7 +119,7 @@
         {
           "num": "03",
           "title": "Coba ERP Anda",
-          "desc": "Kami menyiapkan ruang kerja khusus Anda. Masa trial tiga hari dimulai setelah toko siap."
+          "desc": "Kami menyiapkan ruang kerja khusus Anda. Masa trial 1 minggu dimulai setelah toko siap."
         },
         {
           "num": "04",
@@ -178,7 +178,7 @@
     },
     "pricing": {
       "title": "Pilihan Paket Sesuai Skala Toko Emas",
-      "subtitle": "Coba fitur Starter gratis 3 hari. Beli paket berlangganan melalui WhatsApp saat Anda siap.",
+      "subtitle": "Coba fitur Starter gratis 1 minggu. Beli paket berlangganan melalui WhatsApp saat Anda siap.",
       "billingLabel": "Periode langganan",
       "billingCycles": { "monthly": "Bulanan", "yearly": "Tahunan" },
       "periodMonth": "/ bulan",
@@ -198,9 +198,13 @@
             "1 Cabang Toko Emas",
             "Hingga 3 Akun Kasir & Staf",
             "POS Kasir & Barcode Scanner",
-            "Manajemen Stok per Kadar (6K - 24K)",
-            "Update Harga Emas Massal",
+            "Manajemen Inventori berdasarkan Kadar & Berat Emas",
+            "Pengaturan Harga Emas",
             "Cetak Label Barcode & Surat Emas",
+            "Buyback Emas & Riwayat Transaksi",
+            "Pencatatan Pembelian & Data Supplier",
+            "Data Pelanggan & Riwayat Pembelian",
+            "Pencatatan Servis & Perbaikan Perhiasan",
             "Laporan Penjualan Harian"
           ],
           "ctaText": "Beli Starter",
@@ -215,12 +219,13 @@
           "badge": "Pilihan Paket",
           "features": [
             "Hingga 3 Cabang Toko Emas",
+            "Hingga 10 Akun Pengguna",
             "Semua Fitur Paket Starter",
-            "Modul Buyback Emas Transparan",
-            "Laporan Mutasi Gramasi & Laba Rugi",
-            "Audit Trail & Log Keamanan Lengkap",
+            "Pengelolaan Operasional Multi-Cabang",
             "Transfer Stok Antar Cabang",
-            "Migrasi Data Excel Dibantu Tim Ahli"
+            "Laporan Akuntansi & Laba Rugi",
+            "Audit Trail & Riwayat Aktivitas Pengguna",
+            "Impor & Ekspor Data Inventori"
           ],
           "ctaText": "Beli Professional"
         },
@@ -229,7 +234,10 @@
           "tagline": "Solusi lengkap untuk jaringan toko emas besar, pengrajin, dan distributor.",
           "featured": false,
           "features": [
-            "Pelatihan Staf Onsite di Toko"
+            "Hingga 50 Cabang Toko Emas",
+            "Hingga 100 Akun Pengguna",
+            "Semua Fitur Paket Professional",
+            "Perhitungan PPN Otomatis"
           ],
           "ctaText": "Beli Enterprise",
           "badge": null
@@ -247,7 +255,7 @@
         },
         {
           "q": "Bisa mencoba ERP sebelum berlangganan?",
-          "a": "Bisa. Pilih Coba Gratis, isi nama toko dan email, verifikasi email, lalu buat password. Paket Trial memiliki fitur dan batas pemakaian Starter selama 3 hari setelah toko siap, tanpa kartu kredit."
+          "a": "Bisa. Pilih Coba Gratis, isi nama toko dan email, verifikasi email, lalu buat password. Paket Trial memiliki fitur dan batas pemakaian Starter selama 1 minggu setelah toko siap, tanpa kartu kredit."
         },
         {
           "q": "Bisa menggunakan identitas toko pada nota?",
@@ -339,7 +347,7 @@
       "detailsUnavailable": "Lihat daftar pecahan dan harga terbaru melalui halaman resmi ANTAM di bawah ini."
     },
     "trial": {
-      "badge": "Trial · Gratis 3 hari",
+      "badge": "Trial · Gratis 1 minggu",
       "title": "Mulai dengan paket Trial gratis",
       "description": "Coba fitur dan batas pemakaian yang sama dengan Starter di ruang kerja khusus toko Anda. Verifikasi email, buat password, lalu mulai mencoba ERP.",
       "highlights": [
@@ -347,8 +355,8 @@
         "Hingga 3 pengguna",
         "Penyimpanan 1 GB"
       ],
-      "cta": "Coba Gratis 3 Hari",
-      "note": "Tanpa kartu kredit. Masa 3 hari dimulai setelah toko siap.",
+      "cta": "Coba Gratis 1 Minggu",
+      "note": "Tanpa kartu kredit. Masa 1 minggu dimulai setelah toko siap.",
       "finalTitle": "Coba langsung di ruang kerja toko Anda.",
       "salesCta": "Beli paket melalui WhatsApp"
     }
@@ -356,7 +364,7 @@
   "en": {
     "meta": {
       "title": "BerkahEmas — Gold Store Software",
-      "description": "Inventory, POS, buyback and reporting for gold stores. Try BerkahEmas free for 3 days, or buy a package through WhatsApp.",
+      "description": "Inventory, POS, buyback and reporting for gold stores. Try BerkahEmas free for 1 week, or buy a package through WhatsApp.",
       "keywords": "gold store software, jewelry POS, inventory, buyback, BerkahEmas"
     },
     "nav": {
@@ -380,7 +388,7 @@
       "titleStart": "BerkahEmas — ",
       "titleHighlight": "Gold Store Software",
       "subheadline": "Inventory, POS, buyback and reporting in one application. See how BerkahEmas fits your store’s daily workflow.",
-      "ctaPrimary": "Try Free for 3 Days",
+      "ctaPrimary": "Try Free for 1 Week",
       "ctaSecondary": "Explore Features",
       "ctaPlans": "View plans and pricing",
       "highlights": [
@@ -473,7 +481,7 @@
         {
           "num": "03",
           "title": "Explore your ERP",
-          "desc": "We prepare your private workspace. Your three-day trial begins when it is ready."
+          "desc": "We prepare your private workspace. Your 1-week trial begins when it is ready."
         },
         {
           "num": "04",
@@ -532,7 +540,7 @@
     },
     "pricing": {
       "title": "Transparent Plans for Every Jewelry Retailer",
-      "subtitle": "Try Starter features free for 3 days. Buy a paid package through WhatsApp when you are ready.",
+      "subtitle": "Try Starter features free for 1 week. Buy a paid package through WhatsApp when you are ready.",
       "billingLabel": "Billing period",
       "billingCycles": { "monthly": "Monthly", "yearly": "Annual" },
       "periodMonth": "/ month",
@@ -552,10 +560,14 @@
             "1 Gold Store Location",
             "Up to 3 Cashier & Staff Accounts",
             "POS Register & Barcode Tag Scanner",
-            "Multi-Karat Inventory Control (6K - 24K)",
-            "Batch Gold Rate Updater",
+            "Inventory Management by Gold Purity & Weight",
+            "Gold Price Settings",
             "Thermal Jewelry Label & Certificate Printing",
-            "Daily Sales & Revenue Reports"
+            "Gold Buyback & Transaction History",
+            "Purchase Records & Supplier Management",
+            "Customer Records & Purchase History",
+            "Jewelry Service & Repair Records",
+            "Daily Sales Reports"
           ],
           "ctaText": "Buy Starter",
           "badge": null
@@ -569,11 +581,13 @@
           "badge": "Featured",
           "features": [
             "Up to 3 Store Locations",
+            "Up to 10 User Accounts",
             "All Starter Plan Features Included",
-            "Physical Gold Gram Mutation & P&L Ledgers",
-            "Complete Security Audit Trail & Activity Logs",
-            "Inter-Branch Stock Transfer with Waybills",
-            "Complimentary Excel Data Migration by Experts"
+            "Multi-Branch Operations Management",
+            "Inter-Branch Stock Transfers",
+            "Accounting & Profit and Loss Reports",
+            "Audit Trail & User Activity History",
+            "Inventory Data Import & Export"
           ],
           "ctaText": "Buy Professional"
         },
@@ -581,7 +595,12 @@
           "name": "Enterprise",
           "tagline": "Complete multi-branch business operating system for jewelry store chains, manufacturers, and distributors.",
           "featured": false,
-          "features": [],
+          "features": [
+            "Up to 50 Store Locations",
+            "Up to 100 User Accounts",
+            "All Professional Plan Features Included",
+            "Automatic PPN Calculation"
+          ],
           "ctaText": "Buy Enterprise",
           "badge": null
         }
@@ -598,7 +617,7 @@
         },
         {
           "q": "Can I try the ERP before subscribing?",
-          "a": "Yes. Choose Try Free, enter your store name and email, verify your email, and set your password. The Trial package has Starter features and limits for 3 days after your store is ready, with no credit card required."
+          "a": "Yes. Choose Try Free, enter your store name and email, verify your email, and set your password. The Trial package has Starter features and limits for 1 week after your store is ready, with no credit card required."
         },
         {
           "q": "Can I use my store’s details on invoices?",
@@ -690,7 +709,7 @@
       "detailsUnavailable": "See available denominations and current prices on the official ANTAM page below."
     },
     "trial": {
-      "badge": "Trial · Free for 3 days",
+      "badge": "Trial · Free for 1 week",
       "title": "Start with a free Trial package",
       "description": "Try the same features and limits as Starter in a private workspace for your store. Verify your email, set your password, and explore the ERP.",
       "highlights": [
@@ -698,8 +717,8 @@
         "Up to 3 users",
         "1 GB storage"
       ],
-      "cta": "Try Free for 3 Days",
-      "note": "No credit card. Your 3 days begin when your store is ready.",
+      "cta": "Try Free for 1 Week",
+      "note": "No credit card. Your 1-week trial begins when your store is ready.",
       "finalTitle": "Try it in your own store workspace.",
       "salesCta": "Buy a package on WhatsApp"
     }
