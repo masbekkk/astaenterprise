@@ -39,7 +39,7 @@ afterEach(async () => {
 test('live Trial plan uses signup while each paid package opens WhatsApp with its own name', async () => {
   await act(async () => root.render(<Home />));
   expect(container.querySelector('[data-testid="hero-primary-cta"]').href).toBe('https://app.berkahemas.web.id/start-trial?lang=id');
-  expect(container.querySelector('[data-testid="trial-offer"]').textContent).toContain('Gratis 1 minggu');
+  expect(container.querySelector('[data-testid="trial-offer"]').textContent).toContain('Gratis 7 hari');
   const purchases = [...container.querySelectorAll('[data-testid="purchase-plan"]')];
   expect(purchases).toHaveLength(3);
   purchases.forEach((link, index) => {
