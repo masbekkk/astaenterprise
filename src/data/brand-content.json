@@ -2,7 +2,7 @@
   "id": {
     "meta": {
       "title": "BerkahEmas — Software Toko Emas",
-      "description": "Software toko emas untuk inventori, POS kasir, buyback, dan laporan. Coba BerkahEmas gratis 1 minggu atau beli paket melalui WhatsApp.",
+      "description": "Software toko emas untuk inventori, POS kasir, buyback, dan laporan. Coba BerkahEmas gratis 7 hari atau beli paket melalui WhatsApp.",
       "keywords": "software toko emas, aplikasi kasir emas, inventori emas, buyback, BerkahEmas"
     },
     "nav": {
@@ -26,7 +26,7 @@
       "titleStart": "BerkahEmas — ",
       "titleHighlight": "Software Toko Emas",
       "subheadline": "Inventori, POS kasir, buyback, dan laporan dalam satu aplikasi. Kenali alur BerkahEmas untuk operasional harian toko Anda.",
-      "ctaPrimary": "Coba Gratis 1 Minggu",
+      "ctaPrimary": "Coba Gratis 7 Hari",
       "ctaSecondary": "Lihat Fitur",
       "ctaPlans": "Lihat paket dan harga",
       "highlights": [
@@ -119,7 +119,7 @@
         {
           "num": "03",
           "title": "Coba ERP Anda",
-          "desc": "Kami menyiapkan ruang kerja khusus Anda. Masa trial 1 minggu dimulai setelah toko siap."
+          "desc": "Kami menyiapkan ruang kerja khusus Anda. Masa trial 7 hari dimulai setelah toko siap."
         },
         {
           "num": "04",
@@ -178,7 +178,7 @@
     },
     "pricing": {
       "title": "Pilihan Paket Sesuai Skala Toko Emas",
-      "subtitle": "Coba fitur Starter gratis 1 minggu. Beli paket berlangganan melalui WhatsApp saat Anda siap.",
+      "subtitle": "Coba fitur Starter gratis 7 hari. Beli paket berlangganan melalui WhatsApp saat Anda siap.",
       "billingLabel": "Periode langganan",
       "billingCycles": { "monthly": "Bulanan", "yearly": "Tahunan" },
       "periodMonth": "/ bulan",
@@ -255,7 +255,7 @@
         },
         {
           "q": "Bisa mencoba ERP sebelum berlangganan?",
-          "a": "Bisa. Pilih Coba Gratis, isi nama toko dan email, verifikasi email, lalu buat password. Paket Trial memiliki fitur dan batas pemakaian Starter selama 1 minggu setelah toko siap, tanpa kartu kredit."
+          "a": "Bisa. Pilih Coba Gratis, isi nama toko dan email, verifikasi email, lalu buat password. Paket Trial memiliki fitur dan batas pemakaian Starter selama 7 hari setelah toko siap, tanpa kartu kredit."
         },
         {
           "q": "Bisa menggunakan identitas toko pada nota?",
@@ -347,7 +347,7 @@
       "detailsUnavailable": "Lihat daftar pecahan dan harga terbaru melalui halaman resmi ANTAM di bawah ini."
     },
     "trial": {
-      "badge": "Trial · Gratis 1 minggu",
+      "badge": "Trial · Gratis 7 hari",
       "title": "Mulai dengan paket Trial gratis",
       "description": "Coba fitur dan batas pemakaian yang sama dengan Starter di ruang kerja khusus toko Anda. Verifikasi email, buat password, lalu mulai mencoba ERP.",
       "highlights": [
@@ -355,8 +355,8 @@
         "Hingga 3 pengguna",
         "Penyimpanan 1 GB"
       ],
-      "cta": "Coba Gratis 1 Minggu",
-      "note": "Tanpa kartu kredit. Masa 1 minggu dimulai setelah toko siap.",
+      "cta": "Coba Gratis 7 Hari",
+      "note": "Tanpa kartu kredit. Masa 7 hari dimulai setelah toko siap.",
       "finalTitle": "Coba langsung di ruang kerja toko Anda.",
       "salesCta": "Beli paket melalui WhatsApp"
     }
@@ -364,7 +364,7 @@
   "en": {
     "meta": {
       "title": "BerkahEmas — Gold Store Software",
-      "description": "Inventory, POS, buyback and reporting for gold stores. Try BerkahEmas free for 1 week, or buy a package through WhatsApp.",
+      "description": "Inventory, POS, buyback and reporting for gold stores. Try BerkahEmas free for 7 days, or buy a package through WhatsApp.",
       "keywords": "gold store software, jewelry POS, inventory, buyback, BerkahEmas"
     },
     "nav": {
@@ -388,7 +388,7 @@
       "titleStart": "BerkahEmas — ",
       "titleHighlight": "Gold Store Software",
       "subheadline": "Inventory, POS, buyback and reporting in one application. See how BerkahEmas fits your store’s daily workflow.",
-      "ctaPrimary": "Try Free for 1 Week",
+      "ctaPrimary": "Try Free for 7 Days",
       "ctaSecondary": "Explore Features",
       "ctaPlans": "View plans and pricing",
       "highlights": [
@@ -481,7 +481,7 @@
         {
           "num": "03",
           "title": "Explore your ERP",
-          "desc": "We prepare your private workspace. Your 1-week trial begins when it is ready."
+          "desc": "We prepare your private workspace. Your 7-day trial begins when it is ready."
         },
         {
           "num": "04",
@@ -540,7 +540,7 @@
     },
     "pricing": {
       "title": "Transparent Plans for Every Jewelry Retailer",
-      "subtitle": "Try Starter features free for 1 week. Buy a paid package through WhatsApp when you are ready.",
+      "subtitle": "Try Starter features free for 7 days. Buy a paid package through WhatsApp when you are ready.",
       "billingLabel": "Billing period",
       "billingCycles": { "monthly": "Monthly", "yearly": "Annual" },
       "periodMonth": "/ month",
@@ -617,7 +617,7 @@
         },
         {
           "q": "Can I try the ERP before subscribing?",
-          "a": "Yes. Choose Try Free, enter your store name and email, verify your email, and set your password. The Trial package has Starter features and limits for 1 week after your store is ready, with no credit card required."
+          "a": "Yes. Choose Try Free, enter your store name and email, verify your email, and set your password. The Trial package has Starter features and limits for 7 days after your store is ready, with no credit card required."
         },
         {
           "q": "Can I use my store’s details on invoices?",
@@ -709,7 +709,7 @@
       "detailsUnavailable": "See available denominations and current prices on the official ANTAM page below."
     },
     "trial": {
-      "badge": "Trial · Free for 1 week",
+      "badge": "Trial · Free for 7 days",
       "title": "Start with a free Trial package",
       "description": "Try the same features and limits as Starter in a private workspace for your store. Verify your email, set your password, and explore the ERP.",
       "highlights": [
@@ -717,8 +717,8 @@
         "Up to 3 users",
         "1 GB storage"
       ],
-      "cta": "Try Free for 1 Week",
-      "note": "No credit card. Your 1-week trial begins when your store is ready.",
+      "cta": "Try Free for 7 Days",
+      "note": "No credit card. Your 7-day trial begins when your store is ready.",
       "finalTitle": "Try it in your own store workspace.",
       "salesCta": "Buy a package on WhatsApp"
     }
