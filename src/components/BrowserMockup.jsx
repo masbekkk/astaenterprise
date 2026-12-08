@@ -15,6 +15,9 @@ export default function BrowserMockup({
   priority = false,
 }) {
   const { t } = useApp();
+  const responsive = /^\/assets\/screenshots\/(dashboard|inventory|pos|buyback|reports)\.(png|webp)$/.test(src || '');
+  const imageBase = responsive ? src.replace(/\.(png|webp)$/, '') : null;
+  const imageSizes = '(min-width: 1280px) 640px, (min-width: 1024px) 55vw, calc(100vw - 64px)';
   return (
     <div
       className={`relative group rounded-xl p-1 transition-all duration-500 ${
@@ -63,7 +66,11 @@ export default function BrowserMockup({
         <div className={`relative w-full bg-zinc-950 overflow-hidden ${aspectRatio}`}>
           {src ? (
             <picture>
-              <source srcSet={src.replace(/\.png$/, ".webp")} type="image/webp" />
+              <source
+                srcSet={responsive ? `${imageBase}-480.webp 480w, ${imageBase}-768.webp 768w, ${imageBase}-1024.webp 1024w, ${imageBase}.webp 1440w` : src.replace(/\.png$/, '.webp')}
+                sizes={responsive ? imageSizes : undefined}
+                type="image/webp"
+              />
               <img
                 src={src}
                 alt={alt}

@@ -133,6 +133,7 @@
 .source-link { display: inline-flex; align-items: center; gap: .35rem; font-size: .75rem; font-weight: 700; color: #102D50; text-decoration: underline; text-decoration-color: #C6A15B; text-underline-offset: 4px; }
 .source-link:hover { text-decoration-color: #102D50; }
 .demo-invitation { background: #102D50; color: #F8F5ED; }
+.demo-invitation .eyebrow { color: #D9BD88; }
 .demo-invitation h2 { color: #F8F5ED; }
 .demo-invitation h2 span { color: #D9BD88; }
 .demo-invitation p { color: #DCE4EF; }

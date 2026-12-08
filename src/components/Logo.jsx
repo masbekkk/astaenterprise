@@ -3,7 +3,7 @@ import brand from '@/data/brand.js';
 const { BRAND } = brand;
 
 export const Logo = ({ className = '', reversed = false }) => (
-  <a href="/" className={`flex min-w-0 items-center gap-2.5 select-none ${className}`} data-testid="logo-home-link" aria-label={`${BRAND.name} — ${BRAND.descriptor}`}>
+  <a href="/" className={`flex min-w-0 items-center gap-2.5 select-none ${className}`} data-testid="logo-home-link">
     <img src={`/brand/berkahemas/v1/icon-${reversed ? 'reversed' : 'color'}.svg`} width="44" height="44" className="h-11 w-11 shrink-0" alt="" />
     <span className="min-w-0 leading-tight">
       <span className={`block text-xl font-bold tracking-tight ${reversed ? 'text-ivory' : 'text-foreground'}`} >{BRAND.name}</span>

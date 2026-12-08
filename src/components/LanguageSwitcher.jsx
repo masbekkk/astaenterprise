@@ -1,5 +1,4 @@
 import React from "react";
-import { motion } from "framer-motion";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useApp } from "@/context/AppContext";
 
@@ -42,10 +41,9 @@ export default function LanguageSwitcher({ className = "" }) {
             }`}
           >
             {isActive && (
-              <motion.div
-                layoutId="activeLangPill"
+              <span
+                aria-hidden="true"
                 className="absolute inset-0 rounded-lg bg-primary -z-10"
-                transition={{ type: "spring", stiffness: 450, damping: 32 }}
               />
             )}
             <span className="relative">{opt.label}</span>

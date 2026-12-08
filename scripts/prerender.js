@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { BRAND, buildGraph } = require('../src/data/brand.js');
 const content = require('../src/data/brand-content.json');
+const fontCss = fs.readFileSync(path.join(__dirname, '../public/fonts/fonts.css'), 'utf8').replaceAll("url('./", "url('/fonts/");
 const escapeHtml = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 function processTemplate(template, lang) {
@@ -21,7 +22,8 @@ function processTemplate(template, lang) {
   let html = template.replace(/<html[^>]*>/i, `<html lang="${lang}">`)
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`)
     .replace(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/gi, '')
-    .replace(/<link\s+[^>]*rel="(?:canonical|alternate)"[^>]*>\s*/gi, '');
+    .replace(/<link\s+[^>]*rel="(?:canonical|alternate)"[^>]*>\s*/gi, '')
+    .replace(/<link[^>]*href="[^"]*\/fonts\/fonts\.css"[^>]*>/gi, `<style id="local-fonts">${fontCss}</style>`);
   for (const [attr, key, value] of metadata) {
     const tag = `<meta ${attr}="${key}" content="${escapeHtml(value)}" />`;
     const pattern = new RegExp(`<meta\\s+[^>]*${attr}="${key}"[^>]*>`, 'i');
