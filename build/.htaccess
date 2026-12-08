@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.berkahemas\.web\.id$ [NC]
+RewriteRule ^ https://berkahemas.web.id%{REQUEST_URI} [R=301,L]
+RewriteRule ^en$ /en/ [R=301,L]
+ErrorDocument 404 /404.html
+# Serve existing static files/directories; unknown paths must retain HTTP 404.
+# Do not add a catch-all rewrite to index.html.
