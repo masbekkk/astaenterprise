@@ -6,7 +6,7 @@ const escapeHtml = value => String(value).replaceAll('&', '&amp;').replaceAll('"
 
 function processTemplate(template, lang) {
   const { meta, faq } = content[lang];
-  const url = `${BRAND.baseUrl}${lang === 'en' ? '/en' : '/'}`;
+  const url = `${BRAND.baseUrl}${lang === 'en' ? '/en/' : '/'}`;
   const graph = JSON.stringify(buildGraph(lang, faq.items)).replaceAll('<', '\u003c');
   const metadata = [
     ['name', 'title', meta.title], ['name', 'description', meta.description], ['name', 'keywords', meta.keywords],
@@ -27,7 +27,7 @@ function processTemplate(template, lang) {
     const pattern = new RegExp(`<meta\\s+[^>]*${attr}="${key}"[^>]*>`, 'i');
     html = pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `${tag}\n</head>`);
   }
-  const links = `<link rel="canonical" href="${url}" />\n<link rel="alternate" hreflang="id" href="${BRAND.baseUrl}/" />\n<link rel="alternate" hreflang="en" href="${BRAND.baseUrl}/en" />\n<link rel="alternate" hreflang="x-default" href="${BRAND.baseUrl}/" />`;
+  const links = `<link rel="canonical" href="${url}" />\n<link rel="alternate" hreflang="id" href="${BRAND.baseUrl}/" />\n<link rel="alternate" hreflang="en" href="${BRAND.baseUrl}/en/" />\n<link rel="alternate" hreflang="x-default" href="${BRAND.baseUrl}/" />`;
   return html.replace('</head>', `${links}\n<script id="structured-data-graph" type="application/ld+json">${graph}</script>\n</head>`);
 }
 if (require.main === module) {

@@ -11,7 +11,8 @@ for (const lang of ['id', 'en']) {
   assert.equal((html.match(/type="application\/ld\+json"/g) || []).length, 1);
   assert.match(html, new RegExp(`<html lang="${lang}">`));
   assert.ok(html.includes(content[lang].meta.title));
-  assert.ok(html.includes(`${BRAND.baseUrl}${lang === 'en' ? '/en' : '/'}`));
+  assert.ok(html.includes(`rel="canonical" href="${BRAND.baseUrl}${lang === 'en' ? '/en/' : '/'}"`));
+  assert.ok(html.includes(`hreflang="en" href="${BRAND.baseUrl}/en/"`));
   assert.ok(!/aggregateRating|ratingCount|priceValidUntil|ISO|256-bit|200\+|1.second|#1\b/i.test(html));
   assert.ok(html.includes('content="#102D50"'));
   assert.equal(processTemplate(html, lang), html);

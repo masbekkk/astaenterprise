@@ -68,6 +68,17 @@ test('English signup preserves language and paid fallback remains available when
   expect(new URL(purchases[0].href).searchParams.get('text')).toContain('buy the Starter (annual) package');
 });
 
+test('English live pricing translates known API labels without dropping new features or changing quotas', () => {
+  const tiers = getPaidPlanTiers([{ plan: 'starter', price_monthly: 499000, features: [
+    'Hingga 7 Cabang Toko Emas', 'Hingga 15 Akun Pengguna',
+    'POS Kasir & Pemindaian Barcode', 'Buyback Emas & Riwayat Transaksi', 'Custom feature',
+  ] }], content.en.pricing, 'en');
+  expect(tiers[0].features).toEqual([
+    'Up to 7 Store Locations', 'Up to 15 User Accounts',
+    'POS Register & Barcode Scanning', 'Gold Buyback & Transaction History', 'Custom feature',
+  ]);
+});
+
 test('billing options switch to live annual prices and pass the selected period to WhatsApp', async () => {
   await act(async () => root.render(<Home />));
   const pricing = container.querySelector('#pricing');

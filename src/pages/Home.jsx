@@ -74,7 +74,7 @@ export default function Home() {
     icon: galleryIcons[idx % galleryIcons.length],
   }));
 
-  const canonicalUrl = lang === "en" ? "https://berkahemas.web.id/en" : "https://berkahemas.web.id/";
+  const canonicalUrl = lang === "en" ? "https://berkahemas.web.id/en/" : "https://berkahemas.web.id/";
 
   return (
     <div className="bg-background text-zinc-900 min-h-screen selection:bg-brand-500/20 selection:text-brand-900 relative overflow-hidden">

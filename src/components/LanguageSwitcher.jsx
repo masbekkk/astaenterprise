@@ -13,39 +13,7 @@ export default function LanguageSwitcher({ className = "" }) {
     { code: "en", label: "EN" },
   ];
 
-  const handleLanguageSelect = (targetLang) => {
-    if (targetLang === lang) return;
-
-    setLang(targetLang);
-
-    const currentPath = location.pathname;
-    const search = location.search || "";
-    const hash = location.hash || "";
-
-    let newPath = "/";
-
-    if (targetLang === "en") {
-      // Switching to English
-      if (currentPath === "/" || currentPath === "") {
-        newPath = "/en";
-      } else if (!currentPath.startsWith("/en")) {
-        newPath = `/en${currentPath.startsWith("/") ? "" : "/"}${currentPath}`;
-      } else {
-        newPath = currentPath;
-      }
-    } else {
-      // Switching to Indonesian (Default root)
-      if (currentPath === "/en" || currentPath === "/en/") {
-        newPath = "/";
-      } else if (currentPath.startsWith("/en/")) {
-        newPath = currentPath.replace(/^\/en/, "") || "/";
-      } else {
-        newPath = currentPath;
-      }
-    }
-
-    navigate(`${newPath}${search}${hash}`);
-  };
+  const languageUrl = targetLang => `${targetLang === 'en' ? '/en/' : '/'}${location.search || ''}${location.hash || ''}`;
 
   return (
     <div
@@ -57,16 +25,22 @@ export default function LanguageSwitcher({ className = "" }) {
       {options.map((opt) => {
         const isActive = lang === opt.code;
         return (
-          <button
+          <a
             key={opt.code}
-            type="button"
-            onClick={() => handleLanguageSelect(opt.code)}
-            aria-pressed={isActive}
+            href={languageUrl(opt.code)}
+            hrefLang={opt.code}
+            lang={opt.code}
+            onClick={event => {
+              if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+              event.preventDefault();
+              setLang(opt.code);
+              navigate(languageUrl(opt.code));
+            }}
+            aria-current={isActive ? 'page' : undefined}
             className={`relative min-h-[36px] min-w-[38px] px-3.5 py-1.5 text-xs font-bold transition-colors duration-200 rounded-lg z-10 flex items-center justify-center ${
               isActive ? "text-white" : "text-zinc-700 hover:text-zinc-950"
             }`}
           >
-            {/* Morphing active gradient pill background */}
             {isActive && (
               <motion.div
                 layoutId="activeLangPill"
@@ -75,7 +49,7 @@ export default function LanguageSwitcher({ className = "" }) {
               />
             )}
             <span className="relative">{opt.label}</span>
-          </button>
+          </a>
         );
       })}
     </div>

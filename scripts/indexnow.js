@@ -15,7 +15,7 @@ const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 const URL_LIST = [
   `https://${HOST}/`,
-  `https://${HOST}/en`
+  `https://${HOST}/en/`
 ];
 
 const PAYLOAD = {

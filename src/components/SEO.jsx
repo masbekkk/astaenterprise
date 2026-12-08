@@ -6,7 +6,7 @@ const { BRAND, buildGraph } = brand;
 export default function SEO({ title, description, keywords, canonical, lang: pageLang, faqItems = [], robots = 'index, follow' }) {
   const { lang: appLang } = useApp();
   const lang = pageLang || appLang || 'id';
-  const url = canonical || `${BRAND.baseUrl}${lang === 'en' ? '/en' : '/'}`;
+  const url = canonical || `${BRAND.baseUrl}${lang === 'en' ? '/en/' : '/'}`;
   useEffect(() => {
     document.title = title || BRAND.name;
     const meta = (key, value, property = false) => {
@@ -33,7 +33,7 @@ export default function SEO({ title, description, keywords, canonical, lang: pag
     meta('og:locale:alternate', lang === 'en' ? 'id_ID' : 'en_US', true);
     meta('twitter:card', 'summary_large_image');
     link('canonical', url);
-    link('alternate', `${BRAND.baseUrl}/`, 'id'); link('alternate', `${BRAND.baseUrl}/en`, 'en'); link('alternate', `${BRAND.baseUrl}/`, 'x-default');
+    link('alternate', `${BRAND.baseUrl}/`, 'id'); link('alternate', `${BRAND.baseUrl}/en/`, 'en'); link('alternate', `${BRAND.baseUrl}/`, 'x-default');
     let graph = document.getElementById('structured-data-graph');
     if (!graph) { graph = document.createElement('script'); graph.id = 'structured-data-graph'; graph.type = 'application/ld+json'; document.head.appendChild(graph); }
     graph.textContent = JSON.stringify(buildGraph(lang, faqItems));

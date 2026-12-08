@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { AppProvider, useApp } from "@/context/AppContext";
 import PageShell from "@/components/PageShell";
 import Home from "@/pages/Home";
+import NotFound from "@/pages/NotFound";
 import { Toaster } from "@/components/ui/sonner";
 
 function RouteLanguageSync() {
@@ -28,16 +29,9 @@ function App() {
         <RouteLanguageSync />
         <PageShell>
           <Routes>
-            {/* Single Page Architecture */}
-            {/* Indonesian (Default) */}
             <Route path="/" element={<Home />} />
-
-            {/* English (/en) */}
             <Route path="/en" element={<Home />} />
-            <Route path="/en/*" element={<Home />} />
-
-            {/* Fallback to single page */}
-            <Route path="*" element={<Home />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </PageShell>
         <Toaster />

@@ -1,3 +1,18 @@
+import content from '@/data/brand-content.json';
+
+const featureTranslations = new Map(content.id.pricing.tiers.flatMap((tier, index) =>
+  tier.features.map((feature, featureIndex) => [feature, content.en.pricing.tiers[index].features[featureIndex]])
+));
+featureTranslations.set('POS Kasir & Pemindaian Barcode', 'POS Register & Barcode Scanning');
+
+export function localizePlanFeature(feature, lang) {
+  if (lang !== 'en' || typeof feature !== 'string') return feature;
+  if (featureTranslations.has(feature)) return featureTranslations.get(feature);
+  return feature
+    .replace(/^Hingga (\d+) Cabang Toko Emas$/, 'Up to $1 Store Locations')
+    .replace(/^Hingga (\d+) Akun Pengguna$/, 'Up to $1 User Accounts');
+}
+
 export function isTrialPlan(plan) {
   return plan.is_trial === true || (plan.plan || plan.name || '').toLowerCase() === 'trial';
 }
@@ -36,7 +51,7 @@ export function getPaidPlanTiers(plans, pricing, lang, billingCycle = 'monthly')
       ...getPriceDetails(plan, pricing, lang, billingCycle),
       featured,
       badge: featured ? localized?.badge || pricing?.popularBadge : null,
-      features: lang === 'id' && localized?.features?.length ? localized.features : plan.features || localized?.features || [],
+      features: (lang === 'id' && localized?.features?.length ? localized.features : plan.features || localized?.features || []).map(feature => localizePlanFeature(feature, lang)),
       ctaText: localized?.ctaText || (lang === 'id' ? 'Beli Paket' : 'Buy Package'),
     };
   });
